@@ -1,6 +1,7 @@
 import Link from "next/link";
 import TripCard from "@/components/TripCard";
 import SmartImage from "@/components/SmartImage";
+import { photos as alpinePhotos } from "@/data/alps";
 import { trips } from "@/data/trips";
 
 export default function Home() {
@@ -33,6 +34,21 @@ export default function Home() {
         {trips.map((trip, i) => (
           <TripCard key={trip.slug} trip={trip} order={i + 1} />
         ))}
+      </section>
+
+      <section className="mt-14">
+        <h2 className="font-display text-2xl font-semibold text-sea-900">Prospective family trips</h2>
+        <Link href="/alps" className="group mt-4 grid overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-sea-900/5 transition hover:-translate-y-0.5 hover:shadow-xl sm:grid-cols-[2fr,3fr]">
+          <div className="relative min-h-[180px] overflow-hidden bg-sand-100">
+            <SmartImage src={alpinePhotos.seceda.url} alt={alpinePhotos.seceda.caption} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-7">
+            <p className="text-xs font-medium uppercase tracking-wide text-terracotta-600">Summer · Dates open</p>
+            <h3 className="mt-1.5 font-display text-2xl font-semibold text-sea-900">Munich to Zürich through the Alps</h3>
+            <p className="mt-2 text-sm leading-relaxed text-sea-700">Three nights in the Wilder Kaiser, five in the Dolomites and four in Fiss, followed by the train to Zürich for a final airport night.</p>
+            <span className="mt-4 text-sm font-semibold text-terracotta-600">Explore the 14-day plan →</span>
+          </div>
+        </Link>
       </section>
 
       {/* Booked trips tracked as separate plans */}

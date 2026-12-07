@@ -8,6 +8,7 @@ const tabs = [
   { href: "/map", label: "Route map" },
   { href: "/sicily", label: "Sicily ★" },
   { href: "/iceland", label: "Iceland 🇮🇸" },
+  { href: "/alps", label: "Alps 🏔️" },
 ];
 
 /** Slim sticky tab bar shown on every page: Trips | Route map. */

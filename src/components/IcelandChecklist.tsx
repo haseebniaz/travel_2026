@@ -3,29 +3,27 @@
 import { useEffect, useState } from "react";
 import type { ChecklistGroup } from "@/data/iceland";
 
-const STORAGE_KEY = "iceland-family-checklist";
-
 /**
  * The book & pack checklists, with real checkboxes persisted to localStorage
  * so ticks survive reloads on the same device.
  */
-export default function IcelandChecklist({ groups }: { groups: ChecklistGroup[] }) {
+export default function IcelandChecklist({ groups, storageKey = "iceland-family-checklist" }: { groups: ChecklistGroup[]; storageKey?: string }) {
   const [checked, setChecked] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) setChecked(JSON.parse(raw));
+      const raw = window.localStorage.getItem(storageKey);
+      setChecked(raw ? JSON.parse(raw) : {});
     } catch {
       // ignore unreadable storage
     }
-  }, []);
+  }, [storageKey]);
 
   const toggle = (key: string) => {
     setChecked((prev) => {
       const next = { ...prev, [key]: !prev[key] };
       try {
-        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        window.localStorage.setItem(storageKey, JSON.stringify(next));
       } catch {
         // storage may be unavailable; ticks just won't persist
       }

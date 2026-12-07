@@ -4,6 +4,14 @@ All destination photos are from **Wikimedia Commons**, downloaded and self-hoste
 in this repo (see `scripts/fetch-photos.mjs`). Each entry lists the source file
 page, author, and license. Please retain attribution if you reuse them.
 
+- **alps-braies.jpg** — [Pragser Wildsee Seekofel von Bucht.jpg](https://commons.wikimedia.org/wiki/File:Pragser_Wildsee_Seekofel_von_Bucht.jpg) · STirol · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · resized
+- **alps-fiss.jpg** — [Fiss – Wolfsee](https://commons.wikimedia.org/wiki/File:Fiss_-_Wolfsee.jpg) · StefanFiss · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized
+- **alps-funes.jpg** — [Santa Maddalena Funes 2.jpg](https://commons.wikimedia.org/wiki/File:Santa_Maddalena_Funes_2.jpg) · Einaz80 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized
+- **alps-hinterstein.jpg** — [Hintersteiner See von der Steiner Hochalm.JPG](https://commons.wikimedia.org/wiki/File:Hintersteiner_See_von_der_Steiner_Hochalm.JPG) · Ironbernietyrol · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · resized
+- **alps-ortisei.jpg** — [Ortisei view – June 2016](https://commons.wikimedia.org/wiki/File:Ortisei_view_-_June_2016.jpg) · Mx. Granger · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · resized
+- **alps-rail.jpg** — [Railjet passiert Radonatobelbrücke.jpg](https://commons.wikimedia.org/wiki/File:Railjet_passiert_Radonatobelbr%C3%BCcke.jpg) · 32-Fuß-Freak · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized
+- **alps-seceda.jpg** — [The Dolomites from Seceda.jpg](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg) · BobTanGo · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · resized
+- **alps-siusi.jpg** — [Saslonch udu da Mont de Seuc.jpg](https://commons.wikimedia.org/wiki/File:Saslonch_udu_da_Mont_de_Seuc.jpg) · Wolfgang Moroder · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · resized
 - **amalfi-campania-day1.jpg** — [File:View of Spaccanapoli and the Centro Direzionale from Castel Sant'Elmo, Naples, 2010.jpg](https://commons.wikimedia.org/wiki/File:View_of_Spaccanapoli_and_the_Centro_Direzionale_from_Castel_Sant%27Elmo,_Naples,_2010.jpg) · DimiTalen · CC0
 - **amalfi-campania-day2.jpg** — [File:Coast of Sorrento - Campania - Italy - July 12th 2013 - 01.jpg](https://commons.wikimedia.org/wiki/File:Coast_of_Sorrento_-_Campania_-_Italy_-_July_12th_2013_-_01.jpg) · Norbert Nagel · CC BY-SA 3.0
 - **amalfi-campania-day3.jpg** — [File:Seggiovia Anacapri-Monte Solaro-3.jpg](https://commons.wikimedia.org/wiki/File:Seggiovia_Anacapri-Monte_Solaro-3.jpg) · Yair-haklai · CC BY-SA 4.0

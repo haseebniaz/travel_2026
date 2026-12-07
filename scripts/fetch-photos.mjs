@@ -25,6 +25,7 @@ const EXTRA = args.includes("--extra");
 const GUIDE_FLAG = args.includes("--guide");
 const ICELAND_FLAG = args.includes("--iceland");
 const MISSING_ONLY = args.includes("--missing"); // skip slots whose file already exists
+const ALPS_FLAG = args.includes("--alps");
 const ALL = args.includes("--all");
 const OUT = join(dirname(fileURLToPath(import.meta.url)), "..", "public", "images");
 const UA = "travel-2026-dashboard/1.0 (https://github.com/haseebniaz/travel_2026; haseebniaz@gmail.com)";
@@ -343,7 +344,18 @@ function processSlot(name, queries, { download, bad = BAD }) {
   return false;
 }
 
-const doGallery = CREDITS_ONLY || ALL || (!EXTRA && !GUIDE_FLAG && !ICELAND_FLAG);
+const ALPS = {
+  "braies": ["File:Pragser Wildsee Seekofel von Bucht.jpg"],
+  "funes": ["File:Santa Maddalena Funes 2.jpg"],
+  "hinterstein": ["File:Hintersteiner See von der Steiner Hochalm.JPG"],
+  "ortisei": ["File:Ortisei view - June 2016.jpg"],
+  "rail": ["File:Railjet passiert Radonatobelbrücke.jpg"],
+  "seceda": ["File:The Dolomites from Seceda.jpg"],
+  "fiss": ["File:Fiss - Wolfsee.jpg"],
+  "siusi": ["File:Saslonch udu da Mont de Seuc.jpg"],
+};
+
+const doGallery = CREDITS_ONLY || ALL || (!EXTRA && !GUIDE_FLAG && !ICELAND_FLAG && !ALPS_FLAG);
 const doExtra = CREDITS_ONLY || ALL || EXTRA;
 const doGuide = CREDITS_ONLY || ALL || GUIDE_FLAG;
 const doIceland = CREDITS_ONLY || ALL || ICELAND_FLAG;
@@ -367,6 +379,10 @@ if (doIceland) {
   for (const [key, queries] of Object.entries(ICELAND_GUIDE)) {
     processSlot(`iceland-guide-${key}`, queries, { download, bad: ICELAND_RELAXED.has(key) ? RELAXED_BAD : BAD });
   }
+}
+
+if (CREDITS_ONLY || ALL || ALPS_FLAG) {
+  for (const [key, queries] of Object.entries(ALPS)) processSlot(`alps-${key}`, queries, { download });
 }
 
 // attribution file (sorted by filename)
