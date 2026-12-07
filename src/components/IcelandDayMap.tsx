@@ -86,7 +86,7 @@ export default function IcelandDayMap({
 
       map.fitBounds(
         stops.map((s) => [s.lat, s.lng] as [number, number]),
-        { padding: [34, 34], maxZoom }
+        { padding: [34, 34], maxZoom, animate: false }
       );
     })();
 
